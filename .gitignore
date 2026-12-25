@@ -1,0 +1,6 @@
+# Local FastGPT source checkout (managed separately with its own .git)
+/fastgpt/
+
+# Local temporary workspace
+/.dev/
+/.codebuddy/
